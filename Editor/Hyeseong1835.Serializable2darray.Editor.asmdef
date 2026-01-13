@@ -1,0 +1,10 @@
+{
+    "name": "Hyeseong1835.Serializable2darray.Editor",
+    "references": [
+      "Hyeseong1835.Serializable2darray"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": []
+}
